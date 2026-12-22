@@ -21,4 +21,4 @@ This is the first part of a 60-minute session. Expect the requirements to change
   against them at the end.
 - Commit as you go.
 
-For the last 20 minutes the AI tools are closed.
+For the last 15 minutes the AI tools are closed.
