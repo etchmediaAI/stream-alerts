@@ -8,7 +8,7 @@
 
 You have this repo and `incident.log`. Load is 8 cameras at 25 events/s each.
 
-This is the first part of a 60-minute session. Expect the requirements to change.
+This is the first part of a 60-minute coding session. Expect the requirements to change.
 
 **Rules**
 
