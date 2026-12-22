@@ -1,0 +1,18 @@
+02:10:00.114 INFO  metrics  rss_mb=212 tracks=1904 seen=61220 p50_ms=301 p95_ms=402 batch_avg=63.8
+02:10:03.391 INFO  gateway  timeout after 100ms, retrying stream=cam-03 event=88121 attempt=2
+02:10:03.702 INFO  pipeline alert sent stream=cam-03 track=417 event=88121
+02:10:03.703 INFO  pipeline alert sent stream=cam-03 track=417 event=88121
+02:10:09.020 WARN  gateway  late delivery stream=cam-05 event=90417 behind_ms=1340
+02:10:09.377 INFO  pipeline alert sent stream=cam-05 track=388 event=90422
+02:10:41.006 INFO  pipeline alert sent stream=cam-05 track=388 event=90455
+02:11:17.530 INFO  pipeline status=duplicate stream=cam-07 event=88121 track=96
+02:11:17.571 INFO  pipeline status=duplicate stream=cam-07 event=88122 track=96
+02:12:30.442 WARN  sink     send failed: 503 from pager stream=cam-02 track=151 event=71904
+02:12:30.560 INFO  gateway  5xx, retrying stream=cam-02 event=71904 attempt=2
+02:12:30.931 INFO  pipeline alert sent stream=cam-02 track=151 event=71904
+02:40:00.120 INFO  metrics  rss_mb=1388 tracks=7711 seen=421806 p50_ms=305 p95_ms=409 batch_avg=63.9
+03:05:12.880 WARN  host     gpu temperature 81C (limit 90C)
+03:10:00.117 INFO  metrics  rss_mb=2571 tracks=13480 seen=781977 p50_ms=304 p95_ms=411 batch_avg=63.9
+03:44:58.603 ERROR kernel   oom-kill: constraint=CONSTRAINT_MEMCG task=uvicorn anon-rss=4194304kB
+03:45:06.217 INFO  service  started
+04:10:00.119 INFO  metrics  rss_mb=986 tracks=5710 seen=298740 p50_ms=302 p95_ms=405 batch_avg=63.8
